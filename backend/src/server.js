@@ -14,6 +14,8 @@ import socketHandler from "./sockets/socketHandler.js";
 import socketAuth from "./sockets/socketAuth.js";
 import logger from "./config/logger.js";
 import morgan from "morgan";
+import dns from "node:dns";
+dns.setServers(["8.8.8.8", "1.1.1.1"]);
 
 
 const app=express();
@@ -69,6 +71,6 @@ mongoose.connect(process.env.MONGO_URL).then(()=>{
         logger.info(`API running at http://localhost:3000`);
     });
 }).catch((error)=>{
-    logger.error("Could not start the application:", error.message);
+    logger.error("Could not start the application:", error);
     process.exit(1);
 })
