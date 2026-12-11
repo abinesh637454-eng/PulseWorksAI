@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import TaskForm from "./TaskForm";
 import api from "../api";
 
-const API_URL = "http://localhost:3000/api/tasks";
+const API_URL = "import.meta.env.VITE_API_URL/api/tasks";
 
 const Tasks = () => {
   const [tasks, setTasks] = useState([]);

@@ -68,7 +68,7 @@ app.get("/",(req,res)=>{
 mongoose.connect(process.env.MONGO_URL).then(()=>{
     logger.info("MongoDB Connected");
     server.listen(3000, ()=>{
-        logger.info(`API running at http://localhost:3000`);
+        logger.info(`API running at import.meta.env.VITE_API_URL`);
     });
 }).catch((error)=>{
     logger.error("Could not start the application:", error);

@@ -4,7 +4,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import api from "../api";
 
-const API_URL = "http://localhost:3000/api/tasks";
+const API_URL = "import.meta.env.VITE_API_URL/api/tasks";
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 
 const taskSchema = z.object({
