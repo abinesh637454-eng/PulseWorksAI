@@ -1,5 +1,16 @@
 # React + Vite
 
+## Deploying to Vercel
+
+Set the Vercel project root directory to `frontend`. Add the `VITE_API_URL`
+environment variable in Vercel project settings and redeploy. It must be the
+public URL of a running backend (for example, `https://api.example.com`), not
+`localhost`. The backend must also have MongoDB Atlas network access configured
+for its hosting provider.
+
+The Vercel rewrite serves the React app for routes such as `/login` and
+`/signup`, including when those URLs are opened directly.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:

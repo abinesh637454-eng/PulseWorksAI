@@ -24,6 +24,7 @@ createRoot(document.getElementById('root')).render(
       </Route>
       <Route path="login" element={<Login />} />
       <Route path="signup" element={<Register />} />
+      <Route path="register" element={<Register />} />
     </Routes>
   </BrowserRouter>
 )

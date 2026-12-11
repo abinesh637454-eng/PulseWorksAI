@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router";
 import api from "../api";
 
-const API_URL = "import.meta.env.VITE_API_URL/api/tasks";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:3000"}/api/tasks`;
 
 const TaskDetail = () => {
   const { id } = useParams();

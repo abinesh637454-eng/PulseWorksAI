@@ -22,7 +22,8 @@ const Login = () => {
   const navigate = useNavigate();
  const onSubmit = async(data) => {
     try{
-      let res = await axios.post(`${import.meta.env.VITE_API_URL}/api/auth/login`, data);
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3000";
+      let res = await axios.post(`${apiUrl}/api/auth/login`, data);
 
       
         localStorage.setItem("Token", res.data.token);
@@ -91,7 +92,7 @@ const Login = () => {
           {errors.root && <p className="m-0 text-[13px] leading-[1.4] text-[#b42318]" role="alert">{errors.root.message}</p>}
         </form>
         <p className="mt-[31px] mb-0 text-center text-sm leading-6 text-[#315477]">
-          New here? <Link className="ml-1 text-[#315477] no-underline hover:underline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#203b5e]" to="/register">Create a workspace</Link>
+          New here? <Link className="ml-1 text-[#315477] no-underline hover:underline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#203b5e]" to="/signup">Create a workspace</Link>
         </p>
       </section>
     </main>

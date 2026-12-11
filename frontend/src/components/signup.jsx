@@ -23,7 +23,8 @@ const Register = () => {
   const navigate = useNavigate();
   const onSubmit = async(data) => {
     try{
-      await axios.post("import.meta.env.VITE_API_URL/api/auth/signup",data)
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3000";
+      await axios.post(`${apiUrl}/api/auth/signup`, data)
       alert("register successful, Redirected you to login page")
       navigate("/login")
     }catch(err){
