@@ -1,5 +1,18 @@
 # React + Vite
 
+## Concepts and topics covered
+
+- React components, hooks, and single-page application routing
+- Form handling and validation with React Hook Form and Zod
+- REST API requests with Axios, including loading and error states
+- User signup, login, password hashing, JWT authentication, and protected routes
+- Express routes and middleware with MongoDB and Mongoose
+- Task management, including CRUD operations, status filters, search, and analytics
+- File uploads with Multer and Cloudinary
+- AI-powered task analysis and summaries with Gemini
+- Authenticated real-time communication with Socket.IO
+- Backend testing with Jest and Supertest
+
 ## Deploying to Vercel
 
 Set the Vercel project root directory to `frontend`. Add the `VITE_API_URL`
@@ -10,6 +23,14 @@ for its hosting provider.
 
 The Vercel rewrite serves the React app for routes such as `/login` and
 `/signup`, including when those URLs are opened directly.
+
+## Creating an account and logging in
+
+Create an account from the **Create a workspace** link on the login page, using
+a password that is at least 8 characters long. Then log in with the same email
+and password. If login reports **Invalid email or password**, check that the
+account was created and that both values match. Password recovery is not
+currently available.
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
